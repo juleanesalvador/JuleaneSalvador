@@ -15,7 +15,7 @@ New Era University
 
 - [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate]https://catalog-education.oracle.com/pls/certview/sharebadge?id=A59B3C041B87F990AB58AEB30E7C2E8F29589C6DA3546D2117C34BD75C6DBB04
 - [Oracle Cloud Data Management 2026 Certified Foundations Associate] https://catalog-education.oracle.com/pls/certview/sharebadge?id=AB7D92D061A5F7AA22FC987CDD0B47F5AECC6E5CE5A41A64D410A95BA3733F18
-- [Oracle Cloud Infrastructure 2026 Certified Foundations Associate]
+
 
 ## Skill Sets
 
