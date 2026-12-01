@@ -21,7 +21,7 @@ New Era University
 
 - **Programming:** Java, JavaScript
 - **Databases:** IBM DB2 Cloud
-- **Tools:** Lucidchart, Jaspersoft Studio, HTML
+- **Tools:** Lucidchart, Jaspersoft Studio, Eclipse, HTML
 
 ## Contact Me
 
